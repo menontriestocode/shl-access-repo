@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+beautifulsoup4
+requests
+streamlit
+pyarrow
